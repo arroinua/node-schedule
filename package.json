@@ -23,7 +23,7 @@
     "url": "https://github.com/node-schedule/node-schedule.git"
   },
   "dependencies": {
-    "cron-parser": "1.1.0",
+    "cron-parser": "5.10.1",
     "long-timeout": "0.0.2"
   },
   "devDependencies": {
